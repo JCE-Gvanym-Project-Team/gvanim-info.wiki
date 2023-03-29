@@ -4,3 +4,4 @@
 | A candidate will only apply to a job through the website | Functional | No | Special cases are taken into account, and will be inserted manually to the website by recruiters or admins |
 | A candidate does not need to login in order to apply for a job| Functional | No | The candidate can choose to login in order to view their status |
 | The Drushim section must support mobile displays| Functional | No | |
+| mashehu | mashehu2 | 3| 4|
