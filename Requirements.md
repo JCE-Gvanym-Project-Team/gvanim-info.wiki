@@ -5,3 +5,5 @@
 | A candidate does not need to login in order to apply for a job| Functional | No | The candidate can choose to login in order to view their status |
 | The Drushim section must support mobile displays| Functional | No | |
 | Candidates will login to the system from the website, through SMS | Functional | No |  |
+| The "Apply to a job" page will have the same design as the gvanim.org.il website | Non-Functional | No | |
+
