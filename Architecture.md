@@ -1,0 +1,1 @@
+![](https://github.com/JCE-Gvanym-Project-Team/Gvanym/blob/main/Wiki/Architecture.jpg)
