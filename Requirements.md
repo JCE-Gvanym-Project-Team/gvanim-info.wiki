@@ -17,7 +17,6 @@
 | All website actions should occur within a maximum timeframe of 2 second | No | |
 | The website should be able to handle up to 2,000 concurrent users and 2,000 job listings without experiencing significant slowdowns or crashes | No | |
 | The website should be available at all times, with minimal maintenance downtime | No | |
-| The website should maintain similar design to the www.gvanim.org website | No | |
 | The website should work the latest versions of Chrome, Firefox, Safari, and Edge, as well as on iOS and Android devices | No | |
 | The job search function should be prominently displayed and easy to use | No | |
 | The website should be compliant with the Web Content Accessibility Guidelines (WCAG) 2.1 | No | |
