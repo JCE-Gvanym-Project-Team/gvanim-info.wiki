@@ -11,6 +11,7 @@
 | Admins will be able to post vacancies by interacting with a GUI inside the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
 
 # Non-Functional
+
 | The Requirement | Integrated | Description / Additional Info |
 |:-:|:-:|:-:|:-:|
 | All website actions should occur within a maximum timeframe of 2 second | No | |
