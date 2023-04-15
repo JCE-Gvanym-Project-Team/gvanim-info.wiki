@@ -8,7 +8,7 @@
 | The website will support IOS and Android mobile displays | No |  |
 | Candidates will login to the system from the website, through SMS | No | |
 | The main page of the website should have a search functionality that allows users to search by keywords, location and job scope| No | |
-| Admins will be able to post vacancies by interacting with a GUI inside the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
+| Admins will be able to post vacancies by interacting with the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
 
 # Non-Functional
 
