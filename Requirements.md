@@ -5,7 +5,7 @@
 | Option to add an external file when filling a resume | No | |
 | A candidate will only apply to a job through the website | No | Special cases are taken into account, and will be inserted manually to the website by recruiters or admins |
 | A candidate does not need to login in order to apply for a job | No | The candidate can choose to login in order to view their status |
-| The website will support all mobiles displays | No | "all" means IOS and Android |
+| The website will support IOS and Android mobile displays | No |  |
 | Candidates will login to the system from the website, through SMS | No | |
 | The main page of the website should have a search functionality that allows users to search by keywords, location and job scope| No | |
 | Admins will be able to post vacancies by interacting with a GUI inside the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
