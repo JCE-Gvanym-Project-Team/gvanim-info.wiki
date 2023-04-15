@@ -13,7 +13,7 @@
 # Non-Functional
 
 | The Requirement | Integrated | Description / Additional Info |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | All website actions should occur within a maximum timeframe of 2 second | No | |
 | The website should be able to handle up to 2,000 concurrent users and 2,000 job listings without experiencing significant slowdowns or crashes | No | |
 | The website should be available at all times, with minimal maintenance downtime | No | |
