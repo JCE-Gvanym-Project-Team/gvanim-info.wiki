@@ -9,6 +9,7 @@
 | Candidates will login to the system from the website, through SMS | No | |
 | The main page of the website should have a search functionality that allows users to search by keywords, location and job scope| No | |
 | Admins will be able to post vacancies by interacting with the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
+| The job search page needs to be on an external site (not integrated in www.gvanim.com)| No | |
 
 # Non-Functional
 
@@ -20,4 +21,3 @@
 | The job search function should be prominently displayed and easy to use | No | |
 | The website should be compliant with the Web Content Accessibility Guidelines (WCAG) 2.1 | No | |
 | The color scheme, typography, and logo should be consistent with the www.gvanim.org website | No | |
-| The job search page needs to be on an external site (not integrated in www.gvanim.com)| No | |
