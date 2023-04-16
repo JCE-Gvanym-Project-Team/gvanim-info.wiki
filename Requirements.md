@@ -20,4 +20,4 @@
 | The job search function should be prominently displayed and easy to use | No | |
 | The website should be compliant with the Web Content Accessibility Guidelines (WCAG) 2.1 | No | |
 | The color scheme, typography, and logo should be consistent with the www.gvanim.org website | No | |
-
+| The job search page needs to be on an external site (not integrated in www.gvanim.com)| No | |
