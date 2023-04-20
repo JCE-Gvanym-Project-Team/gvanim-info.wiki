@@ -10,6 +10,7 @@
 | The main page of the website should have a search functionality that allows users to search by keywords, location and job scope| No | |
 | Admins will be able to post vacancies by interacting with the website | No | includes job descriptions, required qualifications, application guidelines and contact information | |
 | The job search page needs to be on an external independent site (not integrated in www.gvanim.com)| No | all the system is independent, we dont have accesses to the current site |
+| There is only one Admin account, but multiple people can use it like in netflix | No | like netflix meaning that there are multiple profiles |
 
 # Non-Functional
 
