@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Architecture](Architecture)
 - [Requirements](Requirements)
-- [Use Case Template](Use Case Template)
+- [Use Case Templates](Use Case Templates)
