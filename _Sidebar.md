@@ -1,3 +1,3 @@
-## Manage Jobs
-
-# Manage Candidates
+- [Home](Home)
+- [Architecture](Architecture)
+- [Requirements](Requirements)
