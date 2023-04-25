@@ -3,7 +3,6 @@
 # Use Cases
   - [Diagram](Use-Case-Diagram)
 
-
   - Templates
     - [Manage Jobs](Manage-Jobs)
     - [Manage Candidates](Manage-Candidates)
