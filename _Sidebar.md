@@ -10,5 +10,5 @@
 # [Requirements](Requirements)
 
 # Architecture
-  - [Database Architecture](Database-Architecture)
   - [Flow Chart](Architecture)
+  - [Database](Database-Architecture)
