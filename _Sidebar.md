@@ -1,5 +1,7 @@
 - [Home](Home)
 - [Architecture](Architecture)
+  - [Database Architecture]()
+  - [Flow Chart]()
 - [Requirements](Requirements)
 - [Use Case Diagram](Use-Case-Diagram)
 - Use Case Templates
