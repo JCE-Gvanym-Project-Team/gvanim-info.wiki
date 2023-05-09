@@ -14,4 +14,9 @@
   - [Database](Database-Architecture)
 
 # Prototype
-  - [Reports Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/%D7%93%D7%A3%20%D7%93%D7%95%D7%97%D7%95%D7%AA.pdf)
+  - [Reports Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Manage%20Reports%20Page.pdf)
+  - [Admin Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Admin%20Page.pdf)
+  - [Eshkol Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Eshkol%20Page.pdf)
+  - [Manage Candidates Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Manage%20Candidates%20Page.pdf)
+  - [Manage Jobs Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Manage%20Jobs%20Page.pdf)
+  - [Recruiters Main Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Recruiters%20Main%20Page.pdf)
