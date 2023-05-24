@@ -1,34 +1,4 @@
-### Candidate:
-
-Test
-
-Checkbox
-
-test add single object: no conflict
-
-test add single object: with conflict
-
-test edit object: no conflict (check that all associated CandidateJobStatus and all associated file edited also \[folder+CV\])
-
-test edit object: with conflict
-
-test remove: check that all associated CandidateJobStatus removed also
-
-test apply: one to one check that CandidateJobStatus added to the DB
-
-test apply: one to many check that CandidateJobStatus added to the DB
-
-test uploadCv: check that file uploaded to firestore, Override the file if it exists
-
-test deleteCv: check that the file was deleted
-
-test getCvUrl: check that link works
-
-test getFilteredCandidates: with multiple arguments
-
-test permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin
-<h1>Unit Tests<h1>
-
+<h1>unit tests<h1>
 ### Candidate:
 
 *   test add single object: no conflict
