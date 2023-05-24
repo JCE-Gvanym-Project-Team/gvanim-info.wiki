@@ -88,7 +88,9 @@
 *   test logoutRecruiter: check that all Recruiter action is "permission denied"
 
 <h1>Combined Tests<h1>
+
 ### multiple candidatures:
+
 *   add 1 Candidate, add 1000 jobs, apply one to many: check the CandidateJobStatus is as expected, cv uploaded
 *   add 1000 Candidate, add 1 jobs, apply many to one: check the CandidateJobStatus is as expected, cv uploaded
 *   add 1000 Candidate, add 1000 jobs, apply one to one: check the CandidateJobStatus is as expected, cv uploaded
