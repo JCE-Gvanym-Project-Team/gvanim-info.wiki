@@ -22,5 +22,5 @@
   - [Recruiters Main Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Recruiters%20Main%20Page.pdf)
 
 # [Risk Assessment](Risk-Assessment)
-# [Test Plan](Test-Plan)
+# [Test Plan]
   - [Database](Database)
