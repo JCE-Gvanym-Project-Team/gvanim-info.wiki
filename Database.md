@@ -1,4 +1,4 @@
-<h1>Unit Test<h1>
+<h1>Unit Tests<h1>
 
 ### Candidate:
 
@@ -87,7 +87,7 @@
 *   test loginAdmin: check Admin action works
 *   test logoutRecruiter: check that all Recruiter action is "permission denied"
 
-### Combined Test:
+<h1>Combined Tests<h1>
 
 *   add 1 Candidate, add 1000 jobs, apply one to many: check the CandidateJobStatus is as expected, cv uploaded
 *   add 1000 Candidate, add 1 jobs, apply many to one: check the CandidateJobStatus is as expected, cv uploaded
