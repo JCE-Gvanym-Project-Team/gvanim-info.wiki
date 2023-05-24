@@ -2,7 +2,7 @@
 
 ### class Candidate:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test add single object: no confict| |
 |test add single object: with confict| |
 |test edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| |
@@ -17,7 +17,7 @@
 |test permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| |
 ### class Job:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test jobNumber generation (with >10000 jobs in the DB)| |
 |test add single object: no confict| |
 |test add single object: with confict| |
@@ -30,7 +30,7 @@
 |test permission: wirte-admin or recruiter of sector, read-everyone| |
 ### class CandidateJobStatus:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test addRecomendation: add single recomendation - file exist in firestore| |
 |test addRecomendation: add more than 3 recomendations - block upload| |
 |test deleteAllRecomendation: delete files not exists in the firestore| |
@@ -47,7 +47,7 @@
 |test permission: wirte-(new CandidateJobStatus: everyone, edit: recruiter of sector or admin), read-recruiter or admin| |
 ### class Recruiter:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test add single object: no confict (check add permission to sectors)| |
 |test add single object: with confict| |
 |test edit object: (check add/remove permission to sectors)| |
@@ -58,7 +58,7 @@
 |test permission: wirte-admin only, read-recruiter or admin| |
 ### class Role:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test add single object: no confict| |
 |test add single object: with confict| |
 |test edit object: update in DB| |
@@ -69,7 +69,7 @@
 |test permission: wirte-admin only, read-recruiter or admin| |
 ### class Stage:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test add single object: no confict| |
 |test add single object: with confict| |
 |test edit object: update in DB| |
@@ -80,7 +80,7 @@
 |test permission: wirte-admin only, read-recruiter or admin| |
 ### Authentication:
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |test registerRecruiter: the recruiter added according to Recruiter object passed as argument| |
 |test loginRecruiter: valid user and pass| |
 |test loginRecruiter: unvalid user| |
@@ -89,9 +89,10 @@
 |test logoutRecruiter: check that all Recruiter action is "permission denied"| |
 
 <h1>combined test:<h1>
+
 ### test
 | test name | passed |
-| :---:   | :---: |
+| :---   | :--- |
 |add 1 Candidate, add 1000 jobs, apply one to many: check the CandidateJobStatus is as expected, cv uploded| |
 |add 1000 Candidate, add 1 jobs, apply many to one: check the CandidateJobStatus is as expected, cv uploded| |
 |add 1000 Candidate, add 1000 jobs, apply one to one: check the CandidateJobStatus is as expected, cv uploded| |
