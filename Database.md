@@ -2,7 +2,7 @@
 
 ### Candidate:
 
-*   test add single object: no conflict - [ ]
+*   - [ ] test add single object: no conflict 
 *   test add single object: with conflict
 *   test edit object: no conflict (check that all associated CandidateJobStatus and all associated file edited also \[folder+CV\])
 *   test edit object: with conflict
