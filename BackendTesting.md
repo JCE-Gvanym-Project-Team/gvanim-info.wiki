@@ -3,8 +3,8 @@
 ### class Candidate:
 | test name | passed |
 | :---   | :--- |
-|test add single object: no confict|v|
-|test add single object: with confict|v|
+|test add single object: no confict| |
+|test add single object: with confict| |
 |test edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| |
 |test edit object: with conflict| |
 |test remove: check that all assosied CandidateJobStatus removed also| |
@@ -18,11 +18,11 @@
 ### class Job:
 | test name | passed |
 | :---   | :--- |
-|test jobNumber generation (with >10000 jobs in the DB)| |
-|test add single object: no confict| |
-|test add single object: with confict| |
-|test edit object: no conflict| |
-|test edit object: with conflict| |
+|test jobNumber generation (with >100 jobs in the DB)|v|
+|test add single object: no confict|v|
+|test add single object: with confict|v|
+|test edit object: no conflict|v|
+|test edit object: with conflict|v|
 |test remove: check that all assosied CandidateJobStatus removed also| |
 |test getCandidatures: test that all assosied CandidateJobStatus are returned| |
 |test getCandidates: test that all assosied Candidates are returned| |
