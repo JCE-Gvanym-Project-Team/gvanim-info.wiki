@@ -20,6 +20,7 @@
   - [Manage Candidates Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Manage%20Candidates%20Page.pdf)
   - [Manage Jobs Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Manage%20Jobs%20Page.pdf)
   - [Recruiters Main Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/Recruiters%20Main%20Page.pdf)
+  - [Drushim Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/DrushimPagePrototype.pdf)
 
 # [Risk Assessment](Risk-Assessment)
 # Test Plan
