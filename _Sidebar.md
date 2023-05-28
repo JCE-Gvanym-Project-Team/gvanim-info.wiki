@@ -23,6 +23,4 @@
   - [Drushim Page](https://github.com/JCE-Gvanym-Project-Team/gvanim-info/blob/main/Prototype/DrushimPagePrototype.pdf)
 
 # [Risk Assessment](Risk-Assessment)
-# Test Plan
-  - [Backend](BackendTesting)
-  - [Frontend](FrontendTesting)
+# [Test Plan](Testing)
