@@ -34,8 +34,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 |test getFilteredJobs: with multiple arguments| | | | | |
 |test permission: wirte-admin or recruiter of sector, read-everyone| | | | | |
 ### class CandidateJobStatus:
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |test addRecomendation: add single recomendation - file exist in firestore| | | | | |
 |test addRecomendation: add more than 3 recomendations - block upload| | | | | |
 |test deleteAllRecomendation: delete files not exists in the firestore| | | | | |
