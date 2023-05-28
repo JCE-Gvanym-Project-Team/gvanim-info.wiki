@@ -5,16 +5,18 @@
 | :---   | :--- | :--- | :--- | :--- | :--- |
 | Add single object: no confict| there are no existing objects with conflicting data in the database |Candidate object to be added | The Candidate object is successfully added to the database without any conflicts | The Candidate object was added without conflicts to firebase | v |
 |Add single object: with confict| There is an existing object in the database with conflicting data |Candidate object to be added |The Candidate object is added to the database, resolving any conflicts appropriately | | | 
-|Edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| | | | | | 
-|Edit object: with conflict| | | | | | | 
-|Remove: check that all assosied CandidateJobStatus removed also| | | | | | | 
-|Apply: one to one check that CandidateJobStatus added to the DB| | | | | | | 
-|Apply: one to many check that CandidateJobStatus added to the DB| | | | | | | 
+Edit object: no conflict (check that all associated CandidateJobStatus and all associated file edited also[folder+CV]) | There is an existing Candidate object in the database without any conflicts. | Updated Candidate object, associated CandidateJobStatus, and associated files | The Candidate object, associated CandidateJobStatus, and associated files are successfully edited in the database. | |
+Edit object: with conflict | There is an existing Candidate object in the database with conflicting data. | Updated Candidate object | The Candidate object is edited in the database, resolving any conflicts appropriately. Associated CandidateJobStatus and associated files are also updated accordingly. | |
+Remove: check that all associated CandidateJobStatus removed also | There is an existing Candidate object in the database with associated CandidateJobStatus. | None (since the test is to remove an existing object) | The Candidate object and associated CandidateJobStatus are removed from the database. | |
+Apply: one to one check that CandidateJobStatus added to the DB | There is an existing Candidate object in the database. | CandidateJobStatus to be added | The CandidateJobStatus is successfully added to the database for the corresponding Candidate object. | |
+Apply: one to many check that CandidateJobStatus added to the DB | There is an existing Candidate object in the database. | CandidateJobStatuses to be added | The CandidateJobStatuses are successfully added to the database for the corresponding Candidate object. | |
+UploadCv: check that file uploaded to Firestore, override the file if it exists | None (since the test is to upload a file) | CV file to be uploaded | The CV file is successfully uploaded to Firestore, replacing any existing file with the same name. | |
 |UploadCv: check that file uploaded to firestore, Override the file if it exists| | | | | | | 
-|DeleteCv : check that the file was deleted| | | | | | | 
+DeleteCv: check that the file was deleted | There is an existing CV file in Firestore. | None (since the test is to delete the file) | The CV file is successfully deleted from Firestore. | |
+GetCvUrl: check that link works | There is an existing CV file in Firestore. | None (since the test is to retrieve the URL) | The URL for accessing the CV file is retrieved and functions correctly. | |
 |GetCvUrl: check that link works| | | | | | | 
-|GetFilteredCandidates: with multiple arguments| | | | | | | 
-|Permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| | | | | | | 
+GetFilteredCandidates: with multiple arguments | There are multiple Candidate objects in the database with different filtering criteria. | Filtering arguments | The function retrieves and returns the filtered Candidate objects based on the provided arguments. | |
+Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin | The user has appropriate permissions (admin, recruiter) for read and write operations. | None (since the test is to check permission restrictions) | Write operations for new Candidate objects are accessible to everyone, while edit operations are restricted to recruiters or admins. Read operations are accessible to recruiters or admins. | |
 ### class Job:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
