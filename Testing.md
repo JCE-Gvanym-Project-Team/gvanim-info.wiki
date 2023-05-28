@@ -51,8 +51,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 |test getFilteredCandidateJobStatuses: with multiple arguments| | | | | |
 |test permission: wirte-(new CandidateJobStatus: everyone, edit: recruiter of sector or admin), read-recruiter or admin| | | | | |
 ### class Recruiter:
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |test add single object: no confict (check add permission to sectors)| | | | | |
 |test add single object: with confict| | | | | |
 |test edit object: (check add/remove permission to sectors)| | | | | |
@@ -62,8 +62,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 |test getRecruitersFromDatabase: check that all Recruiters returned| | | | | |
 |test permission: wirte-admin only, read-recruiter or admin| | | | | |
 ### class Role:
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |test add single object: no confict| | | | | |
 |test add single object: with confict| | | | | |
 |test edit object: update in DB| | | | | |
@@ -73,8 +73,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 |test getClosedRoles: test all closed roles returned| | | | | |
 |test permission: wirte-admin only, read-recruiter or admin| | | | | |
 ### class Stage:
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |test add single object: no confict| | | | | |
 |test add single object: with confict| | | | | |
 |test edit object: update in DB| | | | | |
@@ -84,8 +84,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 |test getClosedStages: test all closed roles returned| | | | | |
 |test permission: wirte-admin only, read-recruiter or admin| | | | | |
 ### Authentication:
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |test registerRecruiter: the recruiter added according to Recruiter object passed as argument| | | | | |
 |test loginRecruiter: valid user and pass| | | | | |
 |test loginRecruiter: unvalid user| | | | | |
@@ -96,8 +96,8 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 <h1>combined test:<h1>
 
 ### test
-| test name | passed |
-| :---   | :--- |
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
 |add 1 Candidate, add 1000 jobs, apply one to many: check the CandidateJobStatus is as expected, cv uploded| | | | | |
 |add 1000 Candidate, add 1 jobs, apply many to one: check the CandidateJobStatus is as expected, cv uploded| | | | | |
 |add 1000 Candidate, add 1000 jobs, apply one to one: check the CandidateJobStatus is as expected, cv uploded| | | | | |
