@@ -19,10 +19,10 @@
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
 |test jobNumber generation (with >100 jobs in the DB)| | | | | v|
-|test add single object: no confict| | | | | | v| 
-|test add single object: with confict| | | | | | v|
-|test edit object: no conflict| | | | | |v | 
-|test edit object: with conflict| | | | | | v| 
+|test add single object: no confict| | | | |v| 
+|test add single object: with confict| | | | |v|
+|test edit object: no conflict| | | | |v| 
+|test edit object: with conflict| | | | |v| 
 |test remove: check that all assosied CandidateJobStatus removed also| |
 |test getCandidatures: test that all assosied CandidateJobStatus are returned| |
 |test getCandidates: test that all assosied Candidates are returned| |
