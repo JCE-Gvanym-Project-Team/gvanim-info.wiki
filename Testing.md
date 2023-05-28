@@ -16,9 +16,9 @@
 |test getFilteredCandidates: with multiple arguments| | | | | | | 
 |test permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| | | | | | | 
 ### class Job:
-| test name | passed |
-| :---   | :--- |
-|test jobNumber generation (with >100 jobs in the DB)|v|
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
+|test jobNumber generation (with >100 jobs in the DB)| | | | | | v | 
 |test add single object: no confict|v|
 |test add single object: with confict|v|
 |test edit object: no conflict|v|
