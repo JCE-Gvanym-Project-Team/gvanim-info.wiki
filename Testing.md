@@ -3,18 +3,18 @@
 ### class Candidate:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
-|test add single object: no confict|  | v |
-|test add single object: with confict| |
-|test edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| |
-|test edit object: with conflict| |
-|test remove: check that all assosied CandidateJobStatus removed also| |
-|test apply: one to one check that CandidateJobStatus added to the DB| |
-|test apply: one to many check that CandidateJobStatus added to the DB| |
-|test uploadCv: check that file uploaded to firestore, Override the file if it exists| |
-|test deleteCv : check that the file was deleted| |
-|test getCvUrl: check that link works| |
-|test getFilteredCandidates: with multiple arguments| |
-|test permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| |
+|test add single object: no confict| | |  | | v |
+|test add single object: with confict| | | | | | 
+|test edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| | | | | | 
+|test edit object: with conflict| | | | | | | 
+|test remove: check that all assosied CandidateJobStatus removed also| | | | | | | 
+|test apply: one to one check that CandidateJobStatus added to the DB| | | | | | | 
+|test apply: one to many check that CandidateJobStatus added to the DB| | | | | | | 
+|test uploadCv: check that file uploaded to firestore, Override the file if it exists| | | | | | | 
+|test deleteCv : check that the file was deleted| | | | | | | 
+|test getCvUrl: check that link works| | | | | | | 
+|test getFilteredCandidates: with multiple arguments| | | | | | | 
+|test permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| | | | | | | 
 ### class Job:
 | test name | passed |
 | :---   | :--- |
