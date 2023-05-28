@@ -6,7 +6,7 @@
 | ViewCandidatePage - test Notes Option | A candidate needs to be clicked from the Jobs Page | A single Candidate object | The candidate's notes field will be updated with the new information the user provided. | | |
 | ManageJobsPage - test new job option | Navigate to the jobs table and press the "New Job" button | All the jobs in firebase | a new job will be created in firebase, and the jobs table will update | as expected, it updates in firebase and refreshes the table | v |
 | ReportsPage -  test a single report | Navigate to the reports page from the navbar, double click on a report | Reports that are saved both in firebase and locally generated | the result will show what it advertised to show | | |
-| DrushimPage - test that adding CV actually adds it in firebase, and updates the management system | navigate to the DrushimPage, choose a job and put information there | a new Candidate object will be created, and linked to a new CandidateJobStatus object | | |
+| DrushimPage - test that adding CV actually adds it in firebase, and updates the management system | navigate to the DrushimPage, choose a job and put information there | Candidates, Jobs and CandidateJobStatus | a new Candidate object will be created, and linked to a new CandidateJobStatus object | | |
 
 
 # Backend Tests:
