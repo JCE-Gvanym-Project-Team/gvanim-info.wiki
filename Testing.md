@@ -1,4 +1,5 @@
-#Frontend Tests:
+# Frontend Tests:
+
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
 | ViewCandidatesPage - test Edit Candidate option | A candidate needs to be clicked from the Jobs Page | Any Candidate object | the candidate's details will be replaced as the page suggests | | |
@@ -8,7 +9,7 @@
 | DrushimPage - test that adding CV actually adds it in firebase, and updates the management system | navigate to the DrushimPage, choose a job and put information there | a new Candidate object will be created, and linked to a new CandidateJobStatus object | | |
 
 
-#Backend Tests:
+# Backend Tests:
 
 ### class Candidate:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
