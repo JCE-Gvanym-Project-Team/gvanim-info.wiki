@@ -1,7 +1,6 @@
 #Frontend Tests:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
-
 | ViewCandidatesPage - test Edit Candidate option | A candidate needs to be clicked from the Jobs Page | Any Candidate object | the candidate's details will be replaced as the page suggests | | |
 
 | ViewCandidatePage - test Notes Option | A candidate needs to be clicked from the Jobs Page | A single Candidate object | The candidate's notes field will be updated with the new information the user provided. | | |
