@@ -1,4 +1,19 @@
-#Backend Testing:
+#Frontend Tests:
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| :---   | :--- | :--- | :--- | :--- | :--- |
+
+| ViewCandidatesPage - test Edit Candidate option | A candidate needs to be clicked from the Jobs Page | Any Candidate object | the candidate's details will be replaced as the page suggests | | |
+
+| ViewCandidatePage - test Notes Option | A candidate needs to be clicked from the Jobs Page | A single Candidate object | The candidate's notes field will be updated with the new information the user provided. | | |
+
+| ManageJobsPage - test new job option | Navigate to the jobs table and press the "New Job" button | All the jobs in firebase | a new job will be created in firebase, and the jobs table will update | as expected, it updates in firebase and refreshes the table | v |
+
+| ReportsPage -  test a single report | Navigate to the reports page from the navbar, double click on a report | Reports that are saved both in firebase and locally generated | the result will show what it advertised to show | | |
+
+| DrushimPage - test that adding CV actually adds it in firebase, and updates the management system | navigate to the DrushimPage, choose a job and put information there | a new Candidate object will be created, and linked to a new CandidateJobStatus object | | |
+
+
+#Backend Tests:
 
 ### class Candidate:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
@@ -18,7 +33,7 @@ GetCvUrl: check that link works | There is an existing CV file in Firestore. | N
 GetFilteredCandidates: with multiple arguments | There are multiple Candidate objects in the database with different filtering criteria. | Filtering arguments | The function retrieves and returns the filtered Candidate objects based on the provided arguments. | |
 Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin | The user has appropriate permissions (admin, recruiter) for read and write operations. | None (since the test is to check permission restrictions) | Write operations for new Candidate objects are accessible to everyone, while edit operations are restricted to recruiters or admins. Read operations are accessible to recruiters or admins. | |
 
-# Tests we plan to fill (just written name for now)
+# More backend tests we haven't filled yet (just written name for now)
 
 ### class Job:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
