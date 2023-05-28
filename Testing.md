@@ -18,9 +18,9 @@
 ### class Job:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
-|test jobNumber generation (with >100 jobs in the DB)| | | | | | v | 
-|test add single object: no confict| | | | | | | 
-|test add single object: with confict| | | | | | | v |
+|test jobNumber generation (with >100 jobs in the DB)| | | | | v|
+|test add single object: no confict| | | | | | v| 
+|test add single object: with confict| | | | | | v|
 |test edit object: no conflict|v|
 |test edit object: with conflict|v|
 |test remove: check that all assosied CandidateJobStatus removed also| |
