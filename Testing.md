@@ -1,20 +1,20 @@
-<h1>unit test:<h1>
+#Backend Testing:
 
 ### class Candidate:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
-|test add single object: no confict| | |  | | v |
-|test add single object: with confict| | | | | | 
-|test edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| | | | | | 
-|test edit object: with conflict| | | | | | | 
-|test remove: check that all assosied CandidateJobStatus removed also| | | | | | | 
-|test apply: one to one check that CandidateJobStatus added to the DB| | | | | | | 
-|test apply: one to many check that CandidateJobStatus added to the DB| | | | | | | 
-|test uploadCv: check that file uploaded to firestore, Override the file if it exists| | | | | | | 
-|test deleteCv : check that the file was deleted| | | | | | | 
-|test getCvUrl: check that link works| | | | | | | 
-|test getFilteredCandidates: with multiple arguments| | | | | | | 
-|test permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| | | | | | | 
+| Add single object: no confict| there are no existing objects with conflicting data in the database |Candidate object to be added | The Candidate object is successfully added to the database without any conflicts | The Candidate object was added without conflicts to firebase | v |
+|Add single object: with confict| There is an existing object in the database with conflicting data |Candidate object to be added |The Candidate object is added to the database, resolving any conflicts appropriately | | | 
+|Edit object: no conflict (check that all assosied CandidateJobStatus and all assosied file edited also[folder+CV])| | | | | | 
+|Edit object: with conflict| | | | | | | 
+|Remove: check that all assosied CandidateJobStatus removed also| | | | | | | 
+|Apply: one to one check that CandidateJobStatus added to the DB| | | | | | | 
+|Apply: one to many check that CandidateJobStatus added to the DB| | | | | | | 
+|UploadCv: check that file uploaded to firestore, Override the file if it exists| | | | | | | 
+|DeleteCv : check that the file was deleted| | | | | | | 
+|GetCvUrl: check that link works| | | | | | | 
+|GetFilteredCandidates: with multiple arguments| | | | | | | 
+|Permission: wirte-(new Candidate: everyone, edit: recruiter or admin), read-recruiter or admin| | | | | | | 
 ### class Job:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
