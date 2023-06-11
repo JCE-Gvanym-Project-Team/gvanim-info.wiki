@@ -13,6 +13,7 @@
 
 ## General:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+|:--- | :--- | :---| :--- | :--- | :---|
 | deploy to firebase safely | click "build_and_deploy.bat" from main | All the project's files | the project will be hosted at gvanim-app.web.app | the website was hosted correctly, but mobile phones display was like desktop display | x |
 
 ### class Candidate:
