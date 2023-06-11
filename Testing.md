@@ -11,6 +11,10 @@
 
 # Backend Tests:
 
+## General:
+| test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
+| deploy to firebase safely | click "build_and_deploy.bat" from main | All the project's files | the project will be hosted at gvanim-app.web.app | the website was hosted correctly, but mobile phones display was like desktop display | x |
+
 ### class Candidate:
 | test name | Pre Condition | Test Data | Expected Results | Actual Results | passed |
 | :---   | :--- | :--- | :--- | :--- | :--- |
@@ -49,6 +53,7 @@ Permission: write-(new Candidate: everyone, edit: recruiter or admin), read-recr
 | :---   | :--- | :--- | :--- | :--- | :--- |
 |test addRecomendation: add single recomendation - file exist in firestore| | | | | |
 |test addRecomendation: add more than 3 recomendations - block upload| | | | | |
+|test getRecomendationUrl: gets a unique URL for every single recomendation file | Ensure there's a recommendation available for a candidate in a specific job (CandidateJobStatus) | The recomendation files, and CandidateJobStatus objects | the function will return a link for each object | the function returns 2 links for each object | x |
 |test deleteAllRecomendation: delete files not exists in the firestore| | | | | |
 |test editInterviewSummery: test case with 0 - add new summery.| | | | | |
 |test editInterviewSummery: test case with 1 - add new summery.| | | | | |
